@@ -1,0 +1,26 @@
+{
+  "name": "SecSuite PWA - Cybersecurity Service",
+  "short_name": "SecSuite",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b6b5b",
+  "theme_color": "#0b6b5b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

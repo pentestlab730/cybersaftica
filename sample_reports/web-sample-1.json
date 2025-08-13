@@ -1,0 +1,12 @@
+{
+  "id": "web-sample-1",
+  "target": "https://example.com",
+  "generated": "2025-08-13T00:00:00Z",
+  "findings": [
+    {
+      "title": "Reflected XSS",
+      "severity": "High",
+      "remediation": "Encode outputs and use CSP"
+    }
+  ]
+}

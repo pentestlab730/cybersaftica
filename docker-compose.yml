@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  secsuite:
+    build: ./backend
+    ports:
+      - '3000:3000'
+    volumes:
+      - ./backend/reports:/app/reports
+      - ./frontend:/app/frontend:ro

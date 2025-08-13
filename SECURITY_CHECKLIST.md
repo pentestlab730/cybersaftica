@@ -1,0 +1,5 @@
+- TLS, HSTS
+- AuthN/AuthZ, RBAC
+- Sandbox scanning workload
+- Secrets management
+- Logging and monitoring
